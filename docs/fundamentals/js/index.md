@@ -216,5 +216,9 @@ try {
 
 ## [Function](./function)
 
+## [sessionStorage](./sessionStorage)
+
+# [Regular Expression](./regular-expression)
+
 ## 参考教程
 https://wangdoc.com/javascript/

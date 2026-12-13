@@ -2,7 +2,7 @@
 
 Document Object Model
 
-## (事件流 Event Flow)[./event-flow]
+## [事件流 Event Flow](./event-flow)
 
 
 

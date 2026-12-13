@@ -27,3 +27,6 @@
 * [前端防御性编程](./defensive-programming)
 * [demo vs example](./demo-vs-example)
 * [ISO 8601 日期时间格式](./ISO-8601)
+* [为什么需要标签模板字符串](./why-tagged-template-literals)
+* [CAP 定理](./cap-theorem)
+* [JWT 入门：一次订单请求如何验证身份](./jwt)

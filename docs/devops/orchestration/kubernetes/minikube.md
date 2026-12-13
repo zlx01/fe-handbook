@@ -43,7 +43,10 @@ minikube addons disable <name>
 
 ```bash
 # 升级集群
-minikube start
+minikube start --kubernetes-version=latest
+
+# 启动第二个集群，-p指定集群名称
+minikube start -p cluster2
 
 # 删除集群
 minikube delete
