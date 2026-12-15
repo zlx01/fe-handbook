@@ -10,6 +10,7 @@
 * https://piotrwitek.github.io/react-redux-typescript-guide/
 * https://transform.tools/html-to-jsx
 * https://www.reactiflux.com/
+* https://github.com/reactjs/react-basic
 
 ## Versions
 
