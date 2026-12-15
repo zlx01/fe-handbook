@@ -30,3 +30,4 @@
 * [为什么需要标签模板字符串](./why-tagged-template-literals)
 * [CAP 定理](./cap-theorem)
 * [JWT 入门：一次订单请求如何验证身份](./jwt)
+* [浏览器页面可见性 API（Page Visibility API）](./page-visibility-api)
