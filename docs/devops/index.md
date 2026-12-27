@@ -74,6 +74,14 @@ DevOps 关注的是让软件从代码变更到生产运行形成一条可重复�
 
 `配置与 Secret → Helm/Kustomize → Workload/Service → Gateway/TLS → 探针与扩缩容 → 告警与排障`
 
+## 环境
+
+* Development
+* Test
+* Staging
+* Pre Production
+* Production
+
 ## References
 
 - [CNCF Cloud Native Landscape](https://landscape.cncf.io/)

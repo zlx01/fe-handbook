@@ -34,3 +34,9 @@ A container is a runnable instance of an image.
 
 - 已创建（created）、重启中（restarting）、运行中（running）、已暂停（paused）和已退出（exited）
 - 容器可以被创建、启动、运行、停止、删除、暂停
+
+## 镜像分层
+
+- 只读层
+- 最顶上可写层
+- 每层都有hash
